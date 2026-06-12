@@ -1,0 +1,15 @@
+# Media Buddy Wiki
+
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Installation And Portable Mode](Installation-and-Portable-Mode)
+- [API Keys](API-Keys)
+- [Search And Topics](Search-and-Topics)
+- [Library And Downloads](Library-and-Downloads)
+- [AI Vision Florence-2](AI-Vision-Florence-2)
+- [REST API](REST-API)
+- [Settings And Data](Settings-and-Data)
+- [Screenshots](Screenshots)
+- [Troubleshooting](Troubleshooting)
+- [Screenshot Checklist](Screenshot-Checklist)
+- [Release Checklist](Release-Checklist)
